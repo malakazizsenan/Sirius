@@ -1,0 +1,4 @@
+Sirius Assessment Update
+Version: 2026.12-adaptive-profile-2
+Runtime: PHP 8+ / MySQL / XAMPP
+Includes: updated question banks, adaptive validation, personalized Arabic specialization narratives, answer review navigation, responsive Arabic option layout.

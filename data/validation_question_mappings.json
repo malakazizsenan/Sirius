@@ -1,0 +1,487 @@
+{
+  "version": "1.1",
+  "method": "Derived only from existing option indicator_map and specialization_indicators in banks.json.",
+  "mappings": [
+    {
+      "question_id": "V01",
+      "specialization_ids": [
+        "SP02",
+        "SP03",
+        "SP04",
+        "SP10"
+      ],
+      "option_specializations": {
+        "V01_A": [
+          "SP04",
+          "SP10"
+        ],
+        "V01_B": [
+          "SP02",
+          "SP03"
+        ]
+      },
+      "option_indicators": {
+        "V01_A": [
+          "analysis",
+          "data_interpretation"
+        ],
+        "V01_B": [
+          "building",
+          "learning_systems",
+          "prediction"
+        ]
+      },
+      "distinguishable_pairs": [
+        {
+          "specialization_ids": [
+            "SP03",
+            "SP04"
+          ],
+          "option_ids": [
+            "V01_A",
+            "V01_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP02",
+            "SP04"
+          ],
+          "option_ids": [
+            "V01_A",
+            "V01_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP03",
+            "SP10"
+          ],
+          "option_ids": [
+            "V01_A",
+            "V01_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP02",
+            "SP10"
+          ],
+          "option_ids": [
+            "V01_A",
+            "V01_B"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "V02",
+      "specialization_ids": [
+        "SP01",
+        "SP02",
+        "SP11"
+      ],
+      "option_specializations": {
+        "V02_A": [
+          "SP01"
+        ],
+        "V02_B": [
+          "SP02",
+          "SP11"
+        ]
+      },
+      "option_indicators": {
+        "V02_A": [
+          "abstract_reasoning",
+          "algorithms",
+          "logical_reasoning"
+        ],
+        "V02_B": [
+          "building",
+          "planning",
+          "software_quality"
+        ]
+      },
+      "distinguishable_pairs": [
+        {
+          "specialization_ids": [
+            "SP01",
+            "SP11"
+          ],
+          "option_ids": [
+            "V02_A",
+            "V02_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP01",
+            "SP02"
+          ],
+          "option_ids": [
+            "V02_A",
+            "V02_B"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "V03",
+      "specialization_ids": [
+        "SP05",
+        "SP07",
+        "SP08"
+      ],
+      "option_specializations": {
+        "V03_A": [
+          "SP07",
+          "SP08"
+        ],
+        "V03_B": [
+          "SP05"
+        ]
+      },
+      "option_indicators": {
+        "V03_A": [
+          "connectivity",
+          "network_operation",
+          "troubleshooting"
+        ],
+        "V03_B": [
+          "investigation",
+          "protection",
+          "security_analysis"
+        ]
+      },
+      "distinguishable_pairs": [
+        {
+          "specialization_ids": [
+            "SP05",
+            "SP08"
+          ],
+          "option_ids": [
+            "V03_A",
+            "V03_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP05",
+            "SP07"
+          ],
+          "option_ids": [
+            "V03_A",
+            "V03_B"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "V04",
+      "specialization_ids": [
+        "SP04",
+        "SP07",
+        "SP08",
+        "SP10",
+        "SP11",
+        "SP12"
+      ],
+      "option_specializations": {
+        "V04_A": [
+          "SP04",
+          "SP07",
+          "SP10",
+          "SP11",
+          "SP12"
+        ],
+        "V04_B": [
+          "SP07",
+          "SP08"
+        ]
+      },
+      "option_indicators": {
+        "V04_A": [
+          "analysis",
+          "business_processes",
+          "organization"
+        ],
+        "V04_B": [
+          "connectivity",
+          "technical_operation",
+          "troubleshooting"
+        ]
+      },
+      "distinguishable_pairs": [
+        {
+          "specialization_ids": [
+            "SP08",
+            "SP11"
+          ],
+          "option_ids": [
+            "V04_A",
+            "V04_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP07",
+            "SP11"
+          ],
+          "option_ids": [
+            "V04_A",
+            "V04_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP07",
+            "SP08"
+          ],
+          "option_ids": [
+            "V04_A",
+            "V04_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP04",
+            "SP08"
+          ],
+          "option_ids": [
+            "V04_A",
+            "V04_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP04",
+            "SP07"
+          ],
+          "option_ids": [
+            "V04_A",
+            "V04_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP08",
+            "SP12"
+          ],
+          "option_ids": [
+            "V04_A",
+            "V04_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP07",
+            "SP12"
+          ],
+          "option_ids": [
+            "V04_A",
+            "V04_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP08",
+            "SP10"
+          ],
+          "option_ids": [
+            "V04_A",
+            "V04_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP07",
+            "SP10"
+          ],
+          "option_ids": [
+            "V04_A",
+            "V04_B"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "V05",
+      "specialization_ids": [
+        "SP02",
+        "SP05",
+        "SP06",
+        "SP07",
+        "SP08"
+      ],
+      "option_specializations": {
+        "V05_A": [
+          "SP02",
+          "SP05",
+          "SP06"
+        ],
+        "V05_B": [
+          "SP02",
+          "SP07",
+          "SP08"
+        ]
+      },
+      "option_indicators": {
+        "V05_A": [
+          "attention_to_detail",
+          "hardware_interest",
+          "problem_solving"
+        ],
+        "V05_B": [
+          "building",
+          "connectivity",
+          "network_operation"
+        ]
+      },
+      "distinguishable_pairs": [
+        {
+          "specialization_ids": [
+            "SP05",
+            "SP08"
+          ],
+          "option_ids": [
+            "V05_A",
+            "V05_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP05",
+            "SP07"
+          ],
+          "option_ids": [
+            "V05_A",
+            "V05_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP02",
+            "SP05"
+          ],
+          "option_ids": [
+            "V05_A",
+            "V05_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP06",
+            "SP08"
+          ],
+          "option_ids": [
+            "V05_A",
+            "V05_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP06",
+            "SP07"
+          ],
+          "option_ids": [
+            "V05_A",
+            "V05_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP02",
+            "SP06"
+          ],
+          "option_ids": [
+            "V05_A",
+            "V05_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP02",
+            "SP08"
+          ],
+          "option_ids": [
+            "V05_A",
+            "V05_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP02",
+            "SP07"
+          ],
+          "option_ids": [
+            "V05_A",
+            "V05_B"
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "V06",
+      "specialization_ids": [
+        "SP02",
+        "SP03",
+        "SP06",
+        "SP09"
+      ],
+      "option_specializations": {
+        "V06_A": [
+          "SP09"
+        ],
+        "V06_B": [
+          "SP02",
+          "SP03",
+          "SP06"
+        ]
+      },
+      "option_indicators": {
+        "V06_A": [
+          "design",
+          "user_experience"
+        ],
+        "V06_B": [
+          "automation",
+          "building",
+          "problem_solving"
+        ]
+      },
+      "distinguishable_pairs": [
+        {
+          "specialization_ids": [
+            "SP03",
+            "SP09"
+          ],
+          "option_ids": [
+            "V06_A",
+            "V06_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP06",
+            "SP09"
+          ],
+          "option_ids": [
+            "V06_A",
+            "V06_B"
+          ]
+        },
+        {
+          "specialization_ids": [
+            "SP02",
+            "SP09"
+          ],
+          "option_ids": [
+            "V06_A",
+            "V06_B"
+          ]
+        }
+      ]
+    }
+  ],
+  "note_ar": "تُستخدم الروابط لاختيار سؤال تحقق عندما تكون التخصصات المتنافسة مدعومة بمؤشرات مختلفة في خيارات السؤال. لا يُنشأ سؤال أو مؤشر جديد."
+}

@@ -1,0 +1,88 @@
+{
+  "version": "1.0",
+  "weights": {
+    "discovery": 0.6,
+    "interests": 0.25,
+    "cognitive": 0.15
+  },
+  "career_values_role": "context_only_not_in_numeric_compatibility",
+  "validation": {
+    "max_questions": 3,
+    "min_questions_when_ambiguous": 1,
+    "questions_when_low_signal": 3,
+    "clear_margin": 12,
+    "low_signal_threshold": 30
+  },
+  "interest_crosswalk": {
+    "INT_ANALYTICAL": [
+      "analysis",
+      "data_interpretation",
+      "decision_support",
+      "pattern_recognition"
+    ],
+    "INT_INVESTIGATIVE": [
+      "investigation",
+      "security_analysis",
+      "learning_systems",
+      "pattern_recognition"
+    ],
+    "INT_CREATIVE": [
+      "design",
+      "experimentation",
+      "building"
+    ],
+    "INT_PRACTICAL": [
+      "hardware_interest",
+      "troubleshooting",
+      "technical_operation",
+      "building"
+    ],
+    "INT_ORGANIZATIONAL": [
+      "organization",
+      "planning",
+      "business_processes",
+      "information_management"
+    ],
+    "INT_DESIGN": [
+      "design"
+    ]
+  },
+  "cognitive_crosswalk": {
+    "COG_LOGICAL": [
+      "logical_reasoning",
+      "logical_problem_solving",
+      "algorithms"
+    ],
+    "COG_ANALYTICAL": [
+      "analysis",
+      "analytical_thinking",
+      "data_interpretation"
+    ],
+    "COG_PATTERN": [
+      "pattern_recognition"
+    ],
+    "COG_ABSTRACT": [
+      "abstract_reasoning",
+      "algorithmic_thinking"
+    ],
+    "COG_SPATIAL": [
+      "spatial_reasoning",
+      "hardware_interest"
+    ]
+  },
+  "method_ar": "وزن استكشاف التخصصات أعلى لأنه يقيس تفضيل الطالب المباشر لمهام التخصص. الميول تضيف تفضيلات أوسع، والقدرات تضيف دليل أداء محدودًا لا يُستخدم للاستبعاد. القيم المهنية سياقية ولا تدخل الدرجة الرقمية.",
+  "discovery_subweights": {
+    "general": 0.8,
+    "validation": 0.2
+  },
+  "notes_ar": [
+    "الأسئلة العامة الستة هي الأساس: سؤالان من كل مجموعة.",
+    "التحقق لا يتجاوز 20% من مكوّن استكشاف التخصصات، وتُقسّم حصته بالتساوي على الأسئلة المعروضة.",
+    "خرائط خيارات الميول إلى مؤشرات التخصصات تصميمية أولية موثقة في بنك الأسئلة وتحتاج مراجعة خبراء قبل اعتبارها معيارًا مقننًا.",
+    "القيم المهنية سياقية ولا تدخل في معادلة التوافق الرقمية."
+  ],
+  "cognitive_reliability_by_question_count": {
+    "1": 0.3,
+    "2": 0.55
+  }
+}
